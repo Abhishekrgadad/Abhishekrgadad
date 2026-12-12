@@ -1,55 +1,21 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=abhishekrgadad.abhishekrgadad" />
+# Abhishek R Gadad
 
-<h1 align="left">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello+Folks!+👋;+I'm+Abhishek+R+Gadad!;" />
-</h1>
-<hr/>
-<h3 align="left">A passionate Programmer and Website Designer with Fair Backend Database Knowledge.</h3>
+I build web applications with Go, React, and Next.js. I like working on a feature end to end, from designing the API to building the interface people use.
 
-###
+[Portfolio](https://abhishekrg.netlify.app/) · [LinkedIn](https://linkedin.com/in/Abhishek-gadad) · [Email](mailto:abhishekrgadad@gmail.com)
 
-<img align="right" height="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"  />
+## Projects to explore
 
-###
+| What I built | Take a look |
+| --- | --- |
+| An e-commerce API with separate permissions for customers, sellers, and admins, built with Go, Fiber, and MongoDB. | [Amazon Server Go](https://github.com/Abhishekrgadad/Amazon-Server-Go) |
+| A chat app with live messaging, online presence, and JWT authentication. | [Full-Stack Chat Application](https://github.com/Abhishekrgadad/Full-Stack-Chat-Application) |
+| A travel guide based on a trip with friends around Karwar, with destination pages and a photo gallery. | [TravelTail](https://github.com/Abhishekrgadad/TravelTail-Tourism-Site) |
 
-<h4 align="left">🌱 I’m currently learning Full Stack Web Development<br><br>💬 Ask me about Programming , Learning , Gadgets , Business<br><br>⚡ Fun fact I am Crazy in Learning New Things and Exploring New Works<br><br> 🪄 C | Go Lang | JAVA | JAVSCRIPT | MERN | MEAN | REACTJS| NEXTJS </h4>
+## What I’m learning
 
-###
+I keep my Go notes alongside code examples. Start with slices and interfaces, then dig into goroutines, channels, and race conditions. [Go-Lang-Book](https://github.com/Abhishekrgadad/Go-Lang-Book)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/Abhishek-gadad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="" height="30" width="40" /></a>
-<a href="https://instagram.com/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" /></a>
+## Contributions
 
-</a>
-<a href="mailto:abhishekrgadad@gmail.com" target="_blank">
-  <img align="center" src="https://img.icons8.com/color/48/000000/gmail-new.png" height="30" width="40" />
-</a>
-</p>
-
-<hr/>
- 
-<h2 align="left">⚒️ Languages and Tools ⚒️</h2>
-<br/>
-<div align="left">
-    <img src="https://skillicons.dev/icons?i=go,html,css,vscode,github,figma" />
-    <img src="https://skillicons.dev/icons?i=javascript,mongodb,c,java,mysql" /><br>
-</div>
-
-<br/>
-<hr/>
-
-<h2 align="left">⚡ Stats ⚡</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishekrgadad&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=blue-green&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=abhishekrgadad&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=blue-green&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekrgadad&radius=16&theme=chartreuse-dark&area=true&order=5&custom_title=Contribution%20Graph%20%20%F0%9F%9A%80" height="300" alt="activity-graph graph"  />
-</div>
-
-<br/>
-<hr/>
-
-<p>Contributions</p>
-<img src="https://raw.githubusercontent.com/abhishekrgadad/abhishekrgadad/output/snake.svg" alt="Snake animation" />
-<hr/>
+![Animated snake following my GitHub contribution calendar](https://raw.githubusercontent.com/Abhishekrgadad/Abhishekrgadad/output/snake.svg)
