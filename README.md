@@ -1,14 +1,14 @@
-<h1>
+<h1 align="left">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&amp;size=35&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=70&amp;duration=4000&amp;lines=Hello%20Folks!%20%F0%9F%91%8B%3BI'm%20Abhishek%20R%20Gadad!" alt="Hello folks! I’m Abhishek R Gadad." width="500" height="70" />
 </h1>
+
+<img align="right" height="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at work" />
 
 I build web applications with Go, React, and Next.js. I like working on a feature end to end, from designing the API to building the interface people use.
 
 [Portfolio](https://abhishekrg.netlify.app/) · [LinkedIn](https://linkedin.com/in/Abhishek-gadad) · [Email](mailto:abhishekrgadad@gmail.com)
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at work" width="180" />
-</p>
+<br clear="all" />
 
 ## Projects to explore
 
