@@ -24,7 +24,3 @@ I keep my Go notes alongside code examples. Start with slices and interfaces, th
 </p>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhishekrgadad&amp;theme=github_dark" alt="GitHub contribution activity over the past year" />
-
-## Contributions
-
-![Animated snake following my GitHub contribution calendar](https://raw.githubusercontent.com/Abhishekrgadad/Abhishekrgadad/output/snake.svg)
