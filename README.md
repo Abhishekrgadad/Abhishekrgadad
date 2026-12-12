@@ -42,14 +42,16 @@
 <h2 align="left">⚡ Stats ⚡</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishekrgadad&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=blue-green&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=abhishekrgadad&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=blue-green&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekrgadad&radius=16&theme=chartreuse-dark&area=true&order=5&custom_title=Contribution%20Graph%20%20%F0%9F%9A%80" height="300" alt="activity-graph graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhishekrgadad&amp;show_icons=true&amp;theme=blue-green" height="150" alt="GitHub stats for Abhishek R Gadad" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Abhishekrgadad&amp;layout=compact&amp;theme=blue-green" height="150" alt="Most used languages across public repositories" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhishekrgadad&amp;theme=github_dark" alt="GitHub contribution activity over the past year" />
 </div>
 
 <br/>
 <hr/>
 
-<p>Contributions</p>
-<img src="https://raw.githubusercontent.com/abhishekrgadad/abhishekrgadad/output/snake.svg" alt="Snake animation" />
-<hr/>
+## Featured projects
+
+- An e-commerce backend with Go, Fiber, and MongoDB, with separate permissions for customers, sellers, and admins. [Amazon Server Go](https://github.com/Abhishekrgadad/Amazon-Server-Go)
+- A real-time chat app with Socket.IO, online presence, and JWT authentication. [Full-Stack Chat Application](https://github.com/Abhishekrgadad/Full-Stack-Chat-Application)
+- A travel guide inspired by a trip around Karwar, with destination pages and a photo gallery. [TravelTail](https://github.com/Abhishekrgadad/TravelTail-Tourism-Site)
